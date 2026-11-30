@@ -17,6 +17,11 @@
             "automerge": false
         },
         {
+            "matchManagers": ["github-actions"],
+            "matchUpdateTypes": ["major"],
+            "automerge": true
+        },
+        {
             "matchPackageNames": ["mozilla-services/syncstorage-rs"],
             "commitMessageTopic": "syncstorage-rs"
         }
