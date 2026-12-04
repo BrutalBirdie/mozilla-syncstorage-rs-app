@@ -11,3 +11,6 @@
 
 [0.1.3]
 * Update syncstorage-rs to v0.25.2
+
+[0.1.4]
+* Update cloudron/base Docker tag to v6.0.2
