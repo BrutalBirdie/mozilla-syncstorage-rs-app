@@ -14,3 +14,6 @@
 
 [0.1.4]
 * Update cloudron/base Docker tag to v6.0.2
+
+[0.1.5]
+* Update cloudron/base Docker tag to v6.0.3
