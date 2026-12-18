@@ -1,4 +1,4 @@
-FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b AS builder
+FROM cloudron/base:6.0.3@sha256:ea744c8ea9444a4a04a5e73de8e9dff6e40c69f6c7d1992147e7674710d00979 AS builder
 
 RUN apt-get update && \
     apt-get install -y libpq-dev pkg-config && \
@@ -21,7 +21,7 @@ RUN printf '{"source": "https://github.com/mozilla-services/syncstorage-rs", "ve
 RUN /root/.cargo/bin/cargo install --path ./syncserver --locked --root /build/out \
         --no-default-features --features=postgres --features=tokenserver-db/postgres
 
-FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b
+FROM cloudron/base:6.0.3@sha256:ea744c8ea9444a4a04a5e73de8e9dff6e40c69f6c7d1992147e7674710d00979
 
 RUN mkdir -p /app/code /app/pkg
 WORKDIR /app/code
