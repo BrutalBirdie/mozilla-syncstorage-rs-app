@@ -5,8 +5,8 @@
   "description": "file://DESCRIPTION.md",
   "changelog": "file://CHANGELOG.md",
   "tagline": "Self-hosted storage for Firefox Sync",
-  "version": "0.1.5",
-  "upstreamVersion": "0.25.2",
+  "version": "0.1.6",
+  "upstreamVersion": "0.26.0",
   "healthCheckPath": "/__heartbeat__",
   "httpPort": 8000,
   "addons": {
